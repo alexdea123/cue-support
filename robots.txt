@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexdea123.github.io/cue-support/sitemap.xml
